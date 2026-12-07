@@ -19,6 +19,6 @@
   },
   "devDependencies": {
     "astronomy-engine": "2.1.19",
-    "lunar-javascript": "1.7.7"
+    "lunar-javascript": "1.7.8"
   }
 }
